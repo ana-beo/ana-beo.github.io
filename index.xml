@@ -6,8 +6,23 @@
     <description>Recent content on Mano Hugo projektukas</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:51:59 +0200</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:21:32 +0200</lastBuildDate>
     <atom:link href="https://ana-beo.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Apie</title>
+      <link>https://ana-beo.github.io/apie/</link>
+      <pubDate>Sun, 13 Dec 2026 00:21:32 +0200</pubDate>
+      <guid>https://ana-beo.github.io/apie/</guid>
+      <description>&lt;p&gt;Šis tinklalapis sukurtas laboratorinio darbo „Hugo ir git“ metu.&lt;/p&gt;
+&lt;h2 id=&#34;kaip-jis-sukurtas&#34;&gt;Kaip jis sukurtas&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Hugo&lt;/strong&gt; sugeneruoja statinį tinklalapį iš &lt;code&gt;.md&lt;/code&gt; failų;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;PaperMod&lt;/strong&gt; tema nustato tinklalapio išvaizdą;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;git&lt;/strong&gt; saugo versijų istoriją ir siunčia pakeitimus į GitHub;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GitHub Pages&lt;/strong&gt; nemokamai viešina tinklalapį adresu &lt;code&gt;ana-beo.github.io&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Tinklalapio kodas ir nustatymai laikomi vienoje GitHub saugykloje, o sugeneruotas tinklalapis – kitoje.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Kaip veikia šis tinklalapis</title>
       <link>https://ana-beo.github.io/posts/antras/</link>
